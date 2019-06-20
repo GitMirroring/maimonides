@@ -1,7 +1,7 @@
 /*
- * Maimonides Suite v1.0.11 - advertisment/information player via embedded Raspberry Pi
+ *  Maimonides Suite - advertisment/information player via embedded Raspberry Pi
  *
- *  Copyright 2012-2013 by it's authors. 
+ *  Copyright 2012-2019 by Joaquín Cuéllar <joa.cuellar (at) riseup (dot) net>. 
  *
  *  Some rights reserved. See COPYING, AUTHORS.
  *  This file may be used under the terms of the GNU General Public
