@@ -1,17 +1,22 @@
 /*
- * Maimonides Suite v1.0.11 - advertisment/information player via embedded Raspberry Pi
+ * this file is part of Maimonides Suite - advertisment/information player via embedded Raspberry Pi
  *
- *  Copyright 2012-2013 by it's authors. 
+ * Copyright 2012-2019 by Joaquín Cuéllar <joa.cuellar (at) riseup (dot) net>.
  *
- *  Some rights reserved. See COPYING, AUTHORS.
- *  This file may be used under the terms of the GNU General Public
- *  License version 3.0 as published by the Free Software Foundation
- *  and appearing in the file COPYING included in the packaging of
- *  this file.
+ * Maimonides Suite is free software: you can redistribute it and/or modify it under the terms of 
+ * the GNU General Public License as published by the Free Software Foundation, 
+ * either version 3 of the License, or (at your option) any later version.
  *
- *  This file is provided AS IS with NO WARRANTY OF ANY KIND, INCLUDING THE
- *  WARRANTY OF DESIGN, MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
- */
+ * Maimonides Suite is distributed in the hope that it will 
+ * be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with Maimonides Suite.  
+ * If not, see <https://www.gnu.org/licenses/>.
+*/
+
 #include <gtk/gtk.h>
 #include <cairo.h>
 #include <wand/magick_wand.h>
